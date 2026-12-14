@@ -3,7 +3,9 @@
 > MinSeok Jung\*, SuBeen Lee\*, Woojin Jun, Hyun Seok Seong, Cheol-Ho Cho, Jae-Pil Heo <br>
 > \* Equal contribution
 
-##### [[arXiv](#)]
+##### Extended version with appendix: [[arXiv](#)]
+
+The arXiv link will be added soon.
 
 ## Train
 To train our ReAct, use follow instructions:
