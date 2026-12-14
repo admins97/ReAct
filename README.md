@@ -3,6 +3,8 @@
 > MinSeok Jung\*, SuBeen Lee\*, Woojin Jun, Hyun Seok Seong, Cheol-Ho Cho, Jae-Pil Heo <br>
 > \* Equal contribution
 
+##### [[Paper](#)]
+
 ## Train
 To train our ReAct, use follow instructions:
 ```
