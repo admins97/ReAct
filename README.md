@@ -1,4 +1,7 @@
-# Implementations for ReAct: Revitalizing Action-centric Representation for Partially Relevant Video Retrieval
+# [AAAI 2027] ReAct: Revitalizing Action-centric Representation for Partially Relevant Video Retrieval
+
+> MinSeok Jung\*, SuBeen Lee\*, Woojin Jun, Hyun Seok Seong, Cheol-Ho Cho, Jae-Pil Heo <br>
+> \* Equal contribution
 
 ## Train
 To train our ReAct, use follow instructions:
